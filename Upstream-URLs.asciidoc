@@ -20,7 +20,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 [format="psv", separator="|", frame="all", grid="all", float="left", options="header", cols="<.<10d,<.<10d,<.<10d,<.<10d,<.<60d", width="100"]
 |===
 ^.^|#
-^.^|Working?
+^.^|OK?
 ^.^|Pin
 ^.^|Py
 ^.^|Link [Key/Repo/Direct]
@@ -103,7 +103,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 [format="psv", separator="|", frame="all", grid="all", float="left", options="header", cols="<.<10d,<.<10d,<.<10d,<.<10d,<.<60d", width="100"]
 |===
 ^.^|#
-^.^|Working?
+^.^|OK?
 ^.^|Pin
 ^.^|Py
 ^.^|Link [Key/Repo/Direct]
@@ -186,7 +186,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 [format="psv", separator="|", frame="all", grid="all", float="left", options="header", cols="<.<10d,<.<10d,<.<10d,<.<10d,<.<60d", width="100"]
 |===
 ^.^|#
-^.^|Working?
+^.^|OK?
 ^.^|Pin
 ^.^|Py
 ^.^|Link [Key/Repo/Direct]
@@ -317,7 +317,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 [format="psv", separator="|", frame="all", grid="all", float="left", options="header", cols="<.<10d,<.<10d,<.<10d,<.<10d,<.<60d", width="100"]
 |===
 ^.^|#
-^.^|Working?
+^.^|OK?
 ^.^|Pin
 ^.^|Py
 ^.^|Link [Key/Repo/Direct]
@@ -400,7 +400,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 [format="psv", separator="|", frame="all", grid="all", float="left", options="header", cols="<.<10d,<.<10d,<.<10d,<.<10d,<.<60d", width="100"]
 |===
 ^.^|#
-^.^|Working?
+^.^|OK?
 ^.^|Pin
 ^.^|Py
 ^.^|Link [Key/Repo/Direct]
@@ -443,7 +443,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 [format="psv", separator="|", frame="all", grid="all", float="left", options="header", cols="<.<10d,<.<10d,<.<10d,<.<10d,<.<60d", width="100"]
 |===
 ^.^|#
-^.^|Working?
+^.^|OK?
 ^.^|Pin
 ^.^|Py
 ^.^|Link [Key/Repo/Direct]
@@ -470,7 +470,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 [format="psv", separator="|", frame="all", grid="all", float="left", options="header", cols="<.<10d,<.<10d,<.<10d,<.<10d,<.<60d", width="100"]
 |===
 ^.^|#
-^.^|Working?
+^.^|OK?
 ^.^|Pin
 ^.^|Py
 ^.^|Link [Key/Repo/Direct]
@@ -529,7 +529,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 [format="psv", separator="|", frame="all", grid="all", float="left", options="header", cols="<.<10d,<.<10d,<.<10d,<.<10d,<.<60d", width="100"]
 |===
 ^.^|#
-^.^|Working?
+^.^|OK?
 ^.^|Pin
 ^.^|Py
 ^.^|Link [Key/Repo/Direct]
