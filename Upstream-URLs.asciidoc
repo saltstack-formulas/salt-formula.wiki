@@ -160,7 +160,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 |No
 |Minor
 |2
-|[K] https://repo.saltstack.com/yum/redhat/7/x86\_64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
+|[K] https://repo.saltstack.com/yum/redhat/7/x86_64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
 [R] https://repo.saltstack.com/yum/redhat/$releasever/$basearch/archive/2018.3.3 +
 [D]
 
@@ -168,7 +168,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 |No
 |Minor
 |3
-|[K] https://repo.saltstack.com/py3/redhat/7/x86\_64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
+|[K] https://repo.saltstack.com/py3/redhat/7/x86_64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
 [R] https://repo.saltstack.com/py3/redhat/$releasever/$basearch/archive/2018.3.3 +
 [D]
 
@@ -176,7 +176,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 |No
 |Minor
 |2
-|[K] https://repo.saltstack.com/yum/redhat/6/x86\_64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
+|[K] https://repo.saltstack.com/yum/redhat/6/x86_64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
 [R] https://repo.saltstack.com/yum/redhat/$releasever/$basearch/archive/2018.3.3 +
 [D]
 |===
@@ -327,7 +327,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 |Latest
 |2
 |[K] +
-[R] http://repo.saltstack.com/opensuse/SLE\_12\_SP2/systemsmanagement:saltstack:products.repo +
+[R] http://repo.saltstack.com/opensuse/SLE_12_SP2/systemsmanagement:saltstack:products.repo +
 [D]
 
 |35
@@ -335,7 +335,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 |Latest
 |2
 |[K] +
-[R] http://repo.saltstack.com/opensuse/SLE\_11\_SP4/systemsmanagement:saltstack:products.repo +
+[R] http://repo.saltstack.com/opensuse/SLE_11_SP4/systemsmanagement:saltstack:products.repo +
 [D]
 
 |36
@@ -343,7 +343,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 |Latest
 |2
 |[K] +
-[R] http://repo.saltstack.com/opensuse/openSUSE\_Leap\_42.2/systemsmanagement:saltstack:products.repo +
+[R] http://repo.saltstack.com/opensuse/openSUSE_Leap_42.2/systemsmanagement:saltstack:products.repo +
 [D]
 
 |37
@@ -351,7 +351,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 |Latest
 |2
 |[K] +
-[R] http://repo.saltstack.com/opensuse/openSUSE\_Leap\_42.3/systemsmanagement:saltstack:products.repo +
+[R] http://repo.saltstack.com/opensuse/openSUSE_Leap_42.3/systemsmanagement:saltstack:products.repo +
 [D]
 
 |38
@@ -359,7 +359,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 |Latest
 |2
 |[K] +
-[R] http://repo.saltstack.com/opensuse/openSUSE\_Tumbleweed/systemsmanagement:saltstack:products.repo +
+[R] http://repo.saltstack.com/opensuse/openSUSE_Tumbleweed/systemsmanagement:saltstack:products.repo +
 [D]
 
 |39
@@ -454,7 +454,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 |2
 |[K] +
 [R] +
-[D] https://repo.saltstack.com/osx/salt-2018.3.3-py2-x86\_64.pkg
+[D] https://repo.saltstack.com/osx/salt-2018.3.3-py2-x86_64.pkg
 
 |48
 |?
@@ -462,7 +462,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 |3
 |[K] +
 [R] +
-[D] https://repo.saltstack.com/osx/salt-2018.3.3-py3-x86\_64.pkg
+[D] https://repo.saltstack.com/osx/salt-2018.3.3-py3-x86_64.pkg
 |===
 
 === Amazon Linux
@@ -511,7 +511,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 |?
 |Minor
 |2
-|[K] https://repo.saltstack.com/yum/amazon/2/x86\_64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
+|[K] https://repo.saltstack.com/yum/amazon/2/x86_64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
 [R] https://repo.saltstack.com/yum/amazon/2/$basearch/archive/2018.3.3 +
 [D]
 
@@ -519,7 +519,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 |?
 |Minor
 |2
-|[K] https://repo.saltstack.com/yum/amazon/latest/x86\_64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
+|[K] https://repo.saltstack.com/yum/amazon/latest/x86_64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
 [R] https://repo.saltstack.com/yum/amazon/latest/$basearch/archive/2018.3.3 +
 [D]
 |===
