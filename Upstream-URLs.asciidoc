@@ -1,0 +1,608 @@
+Initial collection was done during investigations into issue https://github.com/saltstack-formulas/salt-formula/issues/364#issuecomment-457110950[#364].
+
+'''
+
+== Data collated from https://repo.saltstack.com/
+
+This data was retrieved on 2018-01-23, which I've separated by platform.  Some points worth noting:
+
+. I've included the URLs as-is, so not all of them will link directly, e.g.:
+.. https://repo.saltstack.com/yum/redhat/$releasever/$basearch/archive/2018.3.3
+. There are some strange entries under SUSE (39-42), which need to be removed from the page, e.g.:
+.. http://repo.saltstack.com/apt/suse/14.04/amd64/2018.3 trusty main
+. For Windows and macOS, I've excluded the links to the MD5 and SHA256 sums:
+.. These are simply appended to the download URL as `.md5` and `.sha256` respectively.
+. Fedora is not included in the breakdown because:
+.. "Packages are available in the standard Fedora repositories."
+
+=== Debian
+
+[format="psv", separator="|", frame="all", grid="all", float="left", options="header", cols="<.<10d,<.<10d,<.<10d,<.<10d,<.<60d", width="100"]
+|===
+^.^|#
+^.^|Status
+^.^|Pin
+^.^|Py
+^.^|Link [Key/Repo/Direct]
+
+|1
+|?
+|Latest
+|2
+|[K] https://repo.saltstack.com/apt/debian/9/amd64/latest/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/apt/debian/9/amd64/latest stretch main +
+[D]
+
+|2
+|?
+|Latest
+|3
+|[K] https://repo.saltstack.com/py3/debian/9/amd64/latest/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/py3/debian/9/amd64/latest stretch main +
+[D]
+
+|3
+|?
+|Latest
+|2
+|[K] https://repo.saltstack.com/apt/debian/8/amd64/latest/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/apt/debian/8/amd64/latest jessie main +
+[D]
+
+|4
+|?
+|Major
+|2
+|[K] https://repo.saltstack.com/apt/debian/9/amd64/2018.3/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/apt/debian/9/amd64/2018.3 stretch main +
+[D]
+
+|5
+|?
+|Major
+|3
+|[K] https://repo.saltstack.com/py3/debian/9/amd64/2018.3/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/py3/debian/9/amd64/2018.3 stretch main +
+[D]
+
+|6
+|?
+|Major
+|2
+|[K] https://repo.saltstack.com/apt/debian/8/amd64/2018.3/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/apt/debian/8/amd64/2018.3 jessie main +
+[D]
+
+|7
+|?
+|Minor
+|2
+|[K] https://repo.saltstack.com/apt/debian/9/amd64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/apt/debian/9/amd64/archive/2018.3.3 stretch main +
+[D]
+
+|8
+|?
+|Minor
+|3
+|[K] https://repo.saltstack.com/py3/debian/9/amd64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/py3/debian/9/amd64/archive/2018.3.3 stretch main +
+[D]
+
+|9
+|?
+|Minor
+|2
+|[K] https://repo.saltstack.com/apt/debian/8/amd64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/apt/debian/8/amd64/archive/2018.3.3 jessie main +
+[D]
+|===
+
+=== Red Hat / CentOS
+
+[format="psv", separator="|", frame="all", grid="all", float="left", options="header", cols="<.<10d,<.<10d,<.<10d,<.<10d,<.<60d", width="100"]
+|===
+^.^|#
+^.^|Status
+^.^|Pin
+^.^|Py
+^.^|Link [Key/Repo/Direct]
+
+|10
+|?
+|Latest
+|2
+|[K]   +
+[R]   +
+[D] https://repo.saltstack.com/yum/redhat/salt-repo-latest-2.el7.noarch.rpm
+
+|11
+|?
+|Latest
+|3
+|[K]   +
+[R]   +
+[D] https://repo.saltstack.com/py3/redhat/salt-py3-repo-latest-2.el7.noarch.rpm
+
+|12
+|?
+|Latest
+|2
+|[K]   +
+[R]   +
+[D] https://repo.saltstack.com/yum/redhat/salt-repo-latest-2.el6.noarch.rpm
+
+|13
+|?
+|Major
+|2
+|[K]   +
+[R]   +
+[D] https://repo.saltstack.com/yum/redhat/salt-repo-2018.3-1.el7.noarch.rpm
+
+|14
+|?
+|Major
+|3
+|[K]   +
+[R]   +
+[D] https://repo.saltstack.com/py3/redhat/salt-py3-repo-2018.3-1.el7.noarch.rpm
+
+|15
+|?
+|Major
+|2
+|[K]   +
+[R]   +
+[D] https://repo.saltstack.com/yum/redhat/salt-repo-2018.3-1.el6.noarch.rpm
+
+|16
+|?
+|Minor
+|2
+|[K] https://repo.saltstack.com/yum/redhat/7/x86\_64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
+[R] https://repo.saltstack.com/yum/redhat/$releasever/$basearch/archive/2018.3.3 +
+[D]
+
+|17
+|?
+|Minor
+|3
+|[K] https://repo.saltstack.com/py3/redhat/7/x86\_64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
+[R] https://repo.saltstack.com/py3/redhat/$releasever/$basearch/archive/2018.3.3 +
+[D]
+
+|18
+|?
+|Minor
+|2
+|[K] https://repo.saltstack.com/yum/redhat/6/x86\_64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
+[R] https://repo.saltstack.com/yum/redhat/$releasever/$basearch/archive/2018.3.3 +
+[D]
+|===
+
+=== Ubuntu
+
+[format="psv", separator="|", frame="all", grid="all", float="left", options="header", cols="<.<10d,<.<10d,<.<10d,<.<10d,<.<60d", width="100"]
+|===
+^.^|#
+^.^|Status
+^.^|Pin
+^.^|Py
+^.^|Link [Key/Repo/Direct]
+
+|19
+|?
+|Latest
+|2
+|[K] https://repo.saltstack.com/apt/ubuntu/18.04/amd64/latest/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/apt/ubuntu/18.04/amd64/latest bionic main +
+[D]
+
+|20
+|?
+|Latest
+|2
+|[K] https://repo.saltstack.com/apt/ubuntu/16.04/amd64/latest/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/apt/ubuntu/16.04/amd64/latest xenial main +
+[D]
+
+|21
+|?
+|Latest
+|3
+|[K] https://repo.saltstack.com/py3/ubuntu/18.04/amd64/latest/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/py3/ubuntu/18.04/amd64/latest bionic main +
+[D]
+
+|22
+|?
+|Latest
+|3
+|[K] https://repo.saltstack.com/py3/ubuntu/16.04/amd64/latest/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/py3/ubuntu/16.04/amd64/latest xenial main +
+[D]
+
+|23
+|?
+|Latest
+|2
+|[K] https://repo.saltstack.com/apt/ubuntu/14.04/amd64/latest/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/apt/ubuntu/14.04/amd64/latest trusty main +
+[D]
+
+|24
+|?
+|Major
+|2
+|[K] https://repo.saltstack.com/apt/ubuntu/18.04/amd64/2018.3/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/apt/ubuntu/18.04/amd64/2018.3 bionic main +
+[D]
+
+|25
+|?
+|Major
+|2
+|[K] https://repo.saltstack.com/apt/ubuntu/16.04/amd64/2018.3/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/apt/ubuntu/16.04/amd64/2018.3 xenial main +
+[D]
+
+|26
+|?
+|Major
+|3
+|[K] https://repo.saltstack.com/py3/ubuntu/18.04/amd64/2018.3/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/py3/ubuntu/18.04/amd64/2018.3 bionic main +
+[D]
+
+|27
+|?
+|Major
+|3
+|[K] https://repo.saltstack.com/py3/ubuntu/16.04/amd64/2018.3/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/py3/ubuntu/16.04/amd64/2018.3 xenial main +
+[D]
+
+|28
+|?
+|Major
+|2
+|[K] https://repo.saltstack.com/apt/ubuntu/14.04/amd64/2018.3/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/apt/ubuntu/14.04/amd64/2018.3 trusty main +
+[D]
+
+|29
+|?
+|Minor
+|2
+|[K] https://repo.saltstack.com/apt/ubuntu/18.04/amd64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/apt/ubuntu/18.04/amd64/archive/2018.3.3 bionic main +
+[D]
+
+|30
+|?
+|Minor
+|2
+|[K] https://repo.saltstack.com/apt/ubuntu/16.04/amd64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/apt/ubuntu/16.04/amd64/archive/2018.3.3 xenial main +
+[D]
+
+|31
+|?
+|Minor
+|3
+|[K] https://repo.saltstack.com/py3/ubuntu/18.04/amd64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/py3/ubuntu/18.04/amd64/archive/2018.3.3 bionic main +
+[D]
+
+|32
+|?
+|Minor
+|3
+|[K] https://repo.saltstack.com/py3/ubuntu/16.04/amd64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/py3/ubuntu/16.04/amd64/archive/2018.3.3 xenial main +
+[D]
+
+|33
+|?
+|Minor
+|2
+|[K] https://repo.saltstack.com/apt/ubuntu/14.04/amd64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/apt/ubuntu/14.04/amd64/archive/2018.3.3 trusty main +
+[D]
+|===
+
+=== SUSE
+
+[format="psv", separator="|", frame="all", grid="all", float="left", options="header", cols="<.<10d,<.<10d,<.<10d,<.<10d,<.<60d", width="100"]
+|===
+^.^|#
+^.^|Status
+^.^|Pin
+^.^|Py
+^.^|Link [Key/Repo/Direct]
+
+|34
+|?
+|Latest
+|2
+|[K]   +
+[R] http://repo.saltstack.com/opensuse/SLE\_12\_SP2/systemsmanagement:saltstack:products.repo +
+[D]
+
+|35
+|?
+|Latest
+|2
+|[K]   +
+[R] http://repo.saltstack.com/opensuse/SLE\_11\_SP4/systemsmanagement:saltstack:products.repo +
+[D]
+
+|36
+|?
+|Latest
+|2
+|[K]   +
+[R] http://repo.saltstack.com/opensuse/openSUSE\_Leap\_42.2/systemsmanagement:saltstack:products.repo +
+[D]
+
+|37
+|?
+|Latest
+|2
+|[K]   +
+[R] http://repo.saltstack.com/opensuse/openSUSE\_Leap\_42.3/systemsmanagement:saltstack:products.repo +
+[D]
+
+|38
+|?
+|Latest
+|2
+|[K]   +
+[R] http://repo.saltstack.com/opensuse/openSUSE\_Tumbleweed/systemsmanagement:saltstack:products.repo +
+[D]
+
+|39
+|?
+|[N/A]
+|2
+|[K] https://repo.saltstack.com/apt/suse/14.04/amd64/2018.3/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/apt/suse/14.04/amd64/2018.3 trusty main +
+[D]
+
+|40
+|?
+|[N/A]
+|2
+|[K] https://repo.saltstack.com/apt/suse/12.04/amd64/2018.3/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/apt/suse/12.04/amd64/2018.3 precise main +
+[D]
+
+|41
+|?
+|[N/A]
+|2
+|[K] https://repo.saltstack.com/apt/suse/14.04/amd64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/apt/suse/14.04/amd64/archive/2018.3.3 trusty main +
+[D]
+
+|42
+|?
+|[N/A]
+|2
+|[K] https://repo.saltstack.com/apt/suse/12.04/amd64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/apt/suse/12.04/amd64/archive/2018.3.3 precise main +
+[D]
+|===
+
+=== Windows
+
+[format="psv", separator="|", frame="all", grid="all", float="left", options="header", cols="<.<10d,<.<10d,<.<10d,<.<10d,<.<60d", width="100"]
+|===
+^.^|#
+^.^|Status
+^.^|Pin
+^.^|Py
+^.^|Link [Key/Repo/Direct]
+
+|43
+|?
+|Latest
+|2
+|[K]   +
+[R]   +
+[D] https://repo.saltstack.com/windows/Salt-Minion-2018.3.3-Py2-AMD64-Setup.exe
+
+|44
+|?
+|Latest
+|2
+|[K]   +
+[R]   +
+[D] https://repo.saltstack.com/windows/Salt-Minion-2018.3.3-Py2-x86-Setup.exe
+
+|45
+|?
+|Latest
+|3
+|[K]   +
+[R]   +
+[D] https://repo.saltstack.com/windows/Salt-Minion-2018.3.3-Py3-AMD64-Setup.exe
+
+|46
+|?
+|Latest
+|3
+|[K]   +
+[R]   +
+[D] https://repo.saltstack.com/windows/Salt-Minion-2018.3.3-Py3-x86-Setup.exe
+|===
+
+=== macOS
+
+[format="psv", separator="|", frame="all", grid="all", float="left", options="header", cols="<.<10d,<.<10d,<.<10d,<.<10d,<.<60d", width="100"]
+|===
+^.^|#
+^.^|Status
+^.^|Pin
+^.^|Py
+^.^|Link [Key/Repo/Direct]
+
+|47
+|?
+|Latest
+|2
+|[K]   +
+[R]   +
+[D] https://repo.saltstack.com/osx/salt-2018.3.3-py2-x86\_64.pkg
+
+|48
+|?
+|Latest
+|3
+|[K]   +
+[R]   +
+[D] https://repo.saltstack.com/osx/salt-2018.3.3-py3-x86\_64.pkg
+|===
+
+=== Amazon Linux
+
+[format="psv", separator="|", frame="all", grid="all", float="left", options="header", cols="<.<10d,<.<10d,<.<10d,<.<10d,<.<60d", width="100"]
+|===
+^.^|#
+^.^|Status
+^.^|Pin
+^.^|Py
+^.^|Link [Key/Repo/Direct]
+
+|49
+|?
+|Latest
+|2
+|[K]   +
+[R]   +
+[D] https://repo.saltstack.com/yum/amazon/salt-amzn2-repo-latest-2.amzn2.noarch.rpm
+
+|50
+|?
+|Latest
+|2
+|[K]   +
+[R]   +
+[D] https://repo.saltstack.com/yum/amazon/salt-amzn-repo-latest-2.amzn1.noarch.rpm
+
+|51
+|?
+|Major
+|2
+|[K]   +
+[R]   +
+[D] https://repo.saltstack.com/yum/amazon/salt-amzn2-repo-2018.3-2.amzn2.noarch.rpm
+
+|52
+|?
+|Major
+|2
+|[K]   +
+[R]   +
+[D] https://repo.saltstack.com/yum/amazon/salt-amzn-repo-2018.3-1.amzn1.noarch.rpm
+
+|53
+|?
+|Minor
+|2
+|[K] https://repo.saltstack.com/yum/amazon/2/x86\_64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
+[R] https://repo.saltstack.com/yum/amazon/2/$basearch/archive/2018.3.3 +
+[D]
+
+|54
+|?
+|Minor
+|2
+|[K] https://repo.saltstack.com/yum/amazon/latest/x86\_64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
+[R] https://repo.saltstack.com/yum/amazon/latest/$basearch/archive/2018.3.3 +
+[D]
+|===
+
+=== Raspbian
+
+[format="psv", separator="|", frame="all", grid="all", float="left", options="header", cols="<.<10d,<.<10d,<.<10d,<.<10d,<.<60d", width="100"]
+|===
+^.^|#
+^.^|Status
+^.^|Pin
+^.^|Py
+^.^|Link [Key/Repo/Direct]
+
+|55
+|?
+|Latest
+|2
+|[K] https://repo.saltstack.com/apt/debian/9/armhf/latest/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/apt/debian/9/armhf/latest stretch main +
+[D]
+
+|56
+|?
+|Latest
+|3
+|[K] https://repo.saltstack.com/py3/debian/9/armhf/latest/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/py3/debian/9/armhf/latest stretch main +
+[D]
+
+|57
+|?
+|Latest
+|2
+|[K] https://repo.saltstack.com/apt/debian/8/armhf/latest/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/apt/debian/8/armhf/latest jessie main +
+[D]
+
+|58
+|?
+|Major
+|2
+|[K] https://repo.saltstack.com/apt/debian/9/armhf/2018.3/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/apt/debian/9/armhf/2018.3 stretch main +
+[D]
+
+|59
+|?
+|Major
+|3
+|[K] https://repo.saltstack.com/py3/debian/9/armhf/2018.3/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/py3/debian/9/armhf/2018.3 stretch main +
+[D]
+
+|60
+|?
+|Major
+|2
+|[K] https://repo.saltstack.com/apt/debian/8/armhf/2018.3/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/apt/debian/8/armhf/2018.3 jessie main +
+[D]
+
+|61
+|?
+|Minor
+|2
+|[K] https://repo.saltstack.com/apt/debian/9/armhf/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/apt/debian/9/armhf/archive/2018.3.3 stretch main +
+[D]
+
+|62
+|?
+|Minor
+|3
+|[K] https://repo.saltstack.com/py3/debian/9/armhf/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/py3/debian/9/armhf/archive/2018.3.3 stretch main +
+[D]
+
+|63
+|?
+|Minor
+|2
+|[K] https://repo.saltstack.com/apt/debian/8/armhf/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
+[R] http://repo.saltstack.com/apt/debian/8/armhf/archive/2018.3.3 jessie main +
+[D]
+|===
