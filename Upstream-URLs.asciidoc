@@ -74,7 +74,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 [D]
 
 |7
-|No
+|Yes
 |Minor
 |2
 |[K] https://repo.saltstack.com/apt/debian/9/amd64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
@@ -82,7 +82,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 [D]
 
 |8
-|No
+|Yes
 |Minor
 |3
 |[K] https://repo.saltstack.com/py3/debian/9/amd64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
@@ -90,7 +90,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 [D]
 
 |9
-|No
+|Yes
 |Minor
 |2
 |[K] https://repo.saltstack.com/apt/debian/8/amd64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
@@ -157,7 +157,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 [D] https://repo.saltstack.com/yum/redhat/salt-repo-2018.3-1.el6.noarch.rpm
 
 |16
-|No
+|Yes
 |Minor
 |2
 |[K] https://repo.saltstack.com/yum/redhat/7/x86_64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
@@ -165,7 +165,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 [D]
 
 |17
-|No
+|Yes
 |Minor
 |3
 |[K] https://repo.saltstack.com/py3/redhat/7/x86_64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
@@ -173,7 +173,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 [D]
 
 |18
-|No
+|Yes
 |Minor
 |2
 |[K] https://repo.saltstack.com/yum/redhat/6/x86_64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
@@ -272,7 +272,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 [D]
 
 |29
-|No
+|Yes
 |Minor
 |2
 |[K] https://repo.saltstack.com/apt/ubuntu/18.04/amd64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
@@ -280,7 +280,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 [D]
 
 |30
-|No
+|Yes
 |Minor
 |2
 |[K] https://repo.saltstack.com/apt/ubuntu/16.04/amd64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
@@ -288,7 +288,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 [D]
 
 |31
-|No
+|Yes
 |Minor
 |3
 |[K] https://repo.saltstack.com/py3/ubuntu/18.04/amd64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
@@ -296,7 +296,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 [D]
 
 |32
-|No
+|Yes
 |Minor
 |3
 |[K] https://repo.saltstack.com/py3/ubuntu/16.04/amd64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
@@ -304,7 +304,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 [D]
 
 |33
-|No
+|Yes
 |Minor
 |2
 |[K] https://repo.saltstack.com/apt/ubuntu/14.04/amd64/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
@@ -583,7 +583,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 [D]
 
 |61
-|No
+|Yes
 |Minor
 |2
 |[K] https://repo.saltstack.com/apt/debian/9/armhf/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
@@ -591,7 +591,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 [D]
 
 |62
-|No
+|Yes
 |Minor
 |3
 |[K] https://repo.saltstack.com/py3/debian/9/armhf/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
@@ -599,7 +599,7 @@ This data was retrieved on 2018-01-23, which I've separated by platform.  Some p
 [D]
 
 |63
-|No
+|Yes
 |Minor
 |2
 |[K] https://repo.saltstack.com/apt/debian/8/armhf/archive/2018.3.3/SALTSTACK-GPG-KEY.pub +
